@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pregnancy &amp; Endocrinology | Dr. Hamid Fazal's Clinical Endocrinology Series</title>
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f9ff;
+            color: #1a2a3a;
+            line-height: 1.7;
+            padding: 0 1rem 2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 60px rgba(10, 40, 80, 0.08);
+            overflow: hidden;
+            padding: 0 2rem 2rem;
+        }
+
+        a {
+            color: #1a5276;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ---------- TYPOGRAPHY ---------- */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-weight: 600;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+            color: #0b2a41;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 2rem;
+            border-bottom: 3px solid #d4e2f0;
+            padding-bottom: 0.4rem;
+            margin-top: 2.8rem;
+        }
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 2rem;
+        }
+        h4 {
+            font-size: 1.2rem;
+            margin-top: 1.5rem;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #1f3a4f;
+        }
+
+        ul,
+        ol {
+            margin: 0.5rem 0 1.2rem 1.8rem;
+            color: #1f3a4f;
+        }
+        li {
+            margin-bottom: 0.3rem;
+        }
+
+        strong {
+            color: #0b2a41;
+            font-weight: 600;
+        }
+
+        /* ---------- HERO ---------- */
+        .hero {
+            background: linear-gradient(145deg, #eef6fc 0%, #dbe9f5 100%);
+            padding: 3rem 2rem 2.5rem;
+            border-radius: 0 0 2.5rem 2.5rem;
+            margin: 0 -2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 40%;
+            height: 140%;
+            background: radial-gradient(circle, rgba(26, 82, 118, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-brand {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #1a5276;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            color: #0b2a41;
+            line-height: 1.2;
+        }
+
+        .hero-tagline {
+            font-size: 1.2rem;
+            color: #1a5276;
+            font-weight: 400;
+            max-width: 700px;
+            margin-bottom: 0.25rem;
+        }
+
+        .hero-topic {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #0b2a41;
+            margin-top: 0.75rem;
+            padding-top: 0.75rem;
+            border-top: 2px solid rgba(26, 82, 118, 0.2);
+            display: inline-block;
+        }
+
+        /* ---------- AUTHOR CARD ---------- */
+        .author-card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            background: #f8fcff;
+            border: 1px solid #e2edf7;
+            border-radius: 1.5rem;
+            padding: 1.8rem 2rem;
+            margin: 1.8rem 0 2.5rem;
+            align-items: center;
+            box-shadow: 0 6px 18px rgba(10, 40, 80, 0.04);
+        }
+
+        .author-image {
+            flex: 0 0 110px;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #c5dcee;
+            background: #dbe9f5;
+        }
+
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .author-info .name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #0b2a41;
+            margin-bottom: 0.1rem;
+        }
+
+        .author-info .credentials {
+            font-size: 0.95rem;
+            color: #1a5276;
+            font-weight: 500;
+            margin-bottom: 0.3rem;
+        }
+
+        .author-info .bio {
+            font-size: 0.95rem;
+            color: #1f3a4f;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 0.6rem;
+            margin: 0.4rem 0 0.5rem;
+        }
+
+        .badge {
+            background: #e2edf7;
+            color: #0b2a41;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            padding: 0.25rem 0.9rem;
+            border-radius: 20px;
+            border: 1px solid #c5dcee;
+            display: inline-block;
+        }
+
+        .badge-alt {
+            background: #d4e8f5;
+            border-color: #a8c8df;
+        }
+
+        .author-quote {
+            font-style: italic;
+            color: #1a5276;
+            font-size: 0.95rem;
+            border-left: 4px solid #8bb9d6;
+            padding-left: 1rem;
+            margin-top: 0.4rem;
+        }
+
+        /* ---------- CARDS & BOXES ---------- */
+        .card {
+            background: #fafdff;
+            border: 1px solid #e4eef7;
+            border-radius: 1.25rem;
+            padding: 1.5rem 1.8rem;
+            margin: 1.8rem 0;
+            box-shadow: 0 4px 14px rgba(10, 40, 80, 0.03);
+            transition: box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 28px rgba(10, 40, 80, 0.07);
+        }
+
+        .card-blue {
+            background: #eef6fc;
+            border-color: #c5dcee;
+        }
+
+        .card-gold {
+            background: #fefcf3;
+            border-color: #f0e5c6;
+        }
+
+        .card-soft {
+            background: #f5faff;
+            border-color: #d4e2f0;
+        }
+
+        .card h3,
+        .card h4 {
+            margin-top: 0;
+        }
+
+        .highlight-box {
+            background: #e8f1f9;
+            border-left: 6px solid #1a5276;
+            padding: 1.2rem 1.8rem;
+            border-radius: 0 1rem 1rem 0;
+            margin: 1.2rem 0;
+        }
+
+        .clinical-pearl {
+            background: #f0f7fe;
+            border-radius: 1rem;
+            padding: 1.2rem 1.8rem;
+            margin: 1.2rem 0;
+            border: 1px solid #c5dcee;
+            box-shadow: 0 2px 8px rgba(26, 82, 118, 0.05);
+        }
+
+        .clinical-pearl strong {
+            color: #1a5276;
+        }
+
+        .pitfall-box {
+            background: #fdf6f5;
+            border-left: 6px solid #b03a2e;
+            padding: 1.2rem 1.8rem;
+            border-radius: 0 1rem 1rem 0;
+            margin: 1.2rem 0;
+        }
+
+        .emergency-box {
+            background: #fef2f0;
+            border: 2px solid #d9534f;
+            border-radius: 1rem;
+            padding: 1.4rem 1.8rem;
+            margin: 1.2rem 0;
+        }
+
+        .emergency-box h4 {
+            color: #b03a2e;
+            margin-top: 0;
+        }
+
+        .take-home {
+            background: #eaf4eb;
+            border: 1px solid #bcd9c0;
+            border-radius: 1.25rem;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+        }
+
+        .take-home h3 {
+            margin-top: 0;
+            color: #1f6b3b;
+        }
+
+        .take-home ul {
+            list-style: none;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        .take-home ul li {
+            padding-left: 1.8rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .take-home ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #1f6b3b;
+            font-weight: 700;
+        }
+
+        /* ---------- TABLES ---------- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 1.2rem 0;
+            border-radius: 1rem;
+            border: 1px solid #e2edf7;
+            background: #fafdff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            min-width: 480px;
+        }
+
+        thead {
+            background: #e2edf7;
+        }
+
+        th {
+            text-align: left;
+            padding: 0.8rem 1.2rem;
+            font-weight: 600;
+            color: #0b2a41;
+            border-bottom: 2px solid #c5dcee;
+        }
+
+        td {
+            padding: 0.7rem 1.2rem;
+            border-bottom: 1px solid #e8eff5;
+            color: #1f3a4f;
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-wrap.striped tbody tr:nth-child(even) {
+            background: #f5faff;
+        }
+
+        /* ---------- ALGORITHM / FLOW ---------- */
+        .algorithm-step {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 0.8rem 1.5rem;
+            background: #f5faff;
+            border-radius: 1rem;
+            padding: 1rem 1.5rem;
+            margin: 0.8rem 0;
+            border: 1px solid #d4e2f0;
+        }
+
+        .algorithm-step .step-label {
+            font-weight: 700;
+            color: #1a5276;
+            background: #d4e2f0;
+            padding: 0.2rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .algorithm-step .step-content {
+            flex: 1;
+        }
+
+        .flow-arrow {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #8bb9d6;
+            margin: 0.2rem 0;
+            line-height: 1;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem 1.5rem;
+                border-radius: 1.5rem;
+            }
+
+            .hero {
+                padding: 2rem 1rem 1.8rem;
+                margin: 0 -1rem 1.5rem;
+                border-radius: 0 0 1.8rem 1.8rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-topic {
+                font-size: 1.3rem;
+            }
+
+            .hero-tagline {
+                font-size: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            h3 {
+                font-size: 1.3rem;
+            }
+
+            .author-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 1.5rem;
+            }
+
+            .author-image {
+                flex: 0 0 90px;
+                width: 90px;
+                height: 90px;
+            }
+
+            .author-badges {
+                justify-content: center;
+            }
+
+            .author-quote {
+                text-align: left;
+            }
+
+            .card {
+                padding: 1.2rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+                min-width: 320px;
+            }
+
+            th,
+            td {
+                padding: 0.5rem 0.8rem;
+            }
+
+            .algorithm-step {
+                flex-direction: column;
+                gap: 0.4rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 0 0.5rem 1rem;
+            }
+            .container {
+                padding: 0 0.75rem 1rem;
+            }
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            .hero-topic {
+                font-size: 1.1rem;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+            h3 {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* ---------- FOOTER ---------- */
+        .footer {
+            margin-top: 3.5rem;
+            padding-top: 2rem;
+            border-top: 2px solid #e2edf7;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #3a5a72;
+        }
+
+        .footer-brand {
+            font-weight: 700;
+            color: #0b2a41;
+            font-size: 1rem;
+        }
+
+        .footer small {
+            display: block;
+            margin-top: 0.3rem;
+            color: #5a7a92;
+        }
+
+        /* ---------- MISC ---------- */
+        .inline-icon {
+            font-weight: 400;
+            margin-right: 0.2rem;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: #3a5a72;
+            margin-top: -0.3rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .spacer {
+            height: 0.5rem;
+        }
+
+        .text-muted {
+            color: #4a6a82;
+        }
+
+        .ref-list {
+            list-style: none;
+            padding-left: 0;
+            margin-left: 0;
+        }
+
+        .ref-list li {
+            padding-left: 1.8rem;
+            text-indent: -1.8rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.92rem;
+        }
+
+        .ref-list li strong {
+            color: #0b2a41;
+        }
+
+        .badge-sm {
+            font-size: 0.65rem;
+            padding: 0.15rem 0.7rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #e2edf7;
+            margin: 2rem 0;
+        }
+
+        /* ---------- PRINT ---------- */
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 0 0.5in;
+            }
+            .hero {
+                background: #f0f5fa;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .author-card {
+                break-inside: avoid;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .card {
+                break-inside: avoid;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .take-home {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .clinical-pearl {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .emergency-box {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HERO ===== -->
+        <header class="hero">
+            <div class="hero-brand">Dr. Hamid Fazal &bull; Clinical Endocrinology &amp; Metabolic Medicine Series</div>
+            <h1>Pregnancy &amp; Endocrinology</h1>
+            <div class="hero-tagline">Gestational Diabetes &bull; Thyroid &bull; Adrenal &bull; Pituitary &bull; Calcium Disorders</div>
+            <div class="hero-topic">Hormonal Adaptations, Clinical Pearls, and Management Across the Perinatal Period</div>
+        </header>
+
+        <!-- ===== AUTHOR CARD ===== -->
+        <section class="author-card">
+            <div class="author-image">
+                <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" />
+            </div>
+            <div class="author-info">
+                <div class="name">Dr. Hamid Fazal</div>
+                <div class="credentials">MBBS, MD, ECFMG Certified, PGD (Nutrition)</div>
+                <div class="bio">
+                    Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Endocrinology, Metabolic Medicine,
+                    Clinical Nutrition, Neuropsychiatry, Cognitive Aging, Dementia, Chronic Kidney Disease, Dialysis Care, and
+                    Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based
+                    practice, and compassionate patient-centered care.
+                </div>
+                <div class="author-badges">
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge badge-alt">Endocrinology</span>
+                    <span class="badge">Metabolic Medicine</span>
+                    <span class="badge badge-alt">Diabetes Care</span>
+                    <span class="badge">Clinical Nutrition</span>
+                    <span class="badge badge-alt">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                    <span class="badge badge-alt">CKD &amp; Dialysis Care</span>
+                    <span class="badge">Community Mental Health</span>
+                </div>
+                <div class="author-quote">
+                    &ldquo;Understanding hormonal and metabolic disorders through clinical reasoning, evidence, and compassionate care.&rdquo;
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LEARNING OBJECTIVES ===== -->
+        <section>
+            <h2>Learning Objectives</h2>
+            <ul>
+                <li>Understand the physiological endocrine adaptations of pregnancy and their clinical implications.</li>
+                <li>Diagnose and manage gestational diabetes mellitus using current evidence-based guidelines.</li>
+                <li>Recognize and treat thyroid disorders in pregnancy, including hyperthyroidism and hypothyroidism.</li>
+                <li>Identify adrenal, pituitary, and calcium disorders that may complicate pregnancy.</li>
+                <li>Apply clinical reasoning to distinguish physiological changes from pathological endocrine conditions.</li>
+                <li>Develop a practical, patient-centered approach to perinatal endocrine care.</li>
+            </ul>
+        </section>
+
+        <!-- ===== INTRODUCTION ===== -->
+        <section>
+            <h2>Clinical Introduction</h2>
+            <p>
+                Pregnancy is a state of profound physiological adaptation. Every endocrine axis is remodelled to
+                support fetal growth, metabolic demands, and the preparation for lactation. For the clinician, this
+                presents both a challenge and an opportunity: many hormonal changes mimic disease, while subtle
+                deviations can signal serious pathology that threatens both mother and fetus.
+            </p>
+            <div class="highlight-box">
+                <strong>Scenario:</strong> A 32-year-old woman at 28 weeks' gestation presents with fatigue, weight
+                gain, and a goitre. Her TSH is undetectable, and free T4 is elevated. Is this Graves' disease, or
+                could it be gestational transient thyrotoxicosis? Your clinical reasoning—and your choice of
+                investigation—will determine whether she receives antithyroid medication or reassurance.
+            </div>
+            <p>
+                In this chapter, we will walk through the endocrine landscape of pregnancy—from the physiological
+                rises in thyroid-binding globulin to the placental production of human chorionic gonadotropin (hCG)
+                and its thyrotropic effects. We will explore how gestational diabetes develops, why adrenal
+                insufficiency can be life-threatening in labour, and how pituitary disorders may first declare
+                themselves in the peripartum period.
+            </p>
+        </section>
+
+        <!-- ===== ANATOMY & PHYSIOLOGY ===== -->
+        <section>
+            <h2>Anatomy &amp; Physiology Review</h2>
+            <p>
+                The endocrine changes of pregnancy are orchestrated by the placenta, the fetal–placental unit, and
+                the maternal hypothalamic–pituitary–target organ axes. Key physiological adaptations include:
+            </p>
+
+            <div class="card card-blue">
+                <h4>Placental Hormones</h4>
+                <ul>
+                    <li><strong>Human chorionic gonadotropin (hCG):</strong> peaks in the first trimester; has
+                    weak TSH-receptor stimulating activity, leading to a transient fall in TSH.</li>
+                    <li><strong>Human placental lactogen (hPL):</strong> promotes insulin resistance and lipolysis,
+                    increasing glucose availability for the fetus.</li>
+                    <li><strong>Oestrogen and progesterone:</strong> rise exponentially; stimulate thyroid-binding
+                    globulin (TBG) synthesis and alter corticosteroid-binding globulin (CBG) levels.</li>
+                </ul>
+            </div>
+
+            <div class="card card-soft">
+                <h4>Maternal Adaptations</h4>
+                <ul>
+                    <li><strong>Thyroid:</strong> increased TBG raises total T4/T3; free T4 remains normal or
+                    slightly lower in the first trimester. TSH may be suppressed due to hCG.</li>
+                    <li><strong>Adrenal:</strong> cortisol and aldosterone rise due to increased CBG and
+                    renin–angiotensin activity; free cortisol is elevated but the hypothalamic–pituitary–adrenal
+                    axis remains responsive.</li>
+                    <li><strong>Calcium:</strong> increased intestinal absorption of calcium due to calcitriol;
+                    urinary calcium excretion rises; PTH may decrease slightly.</li>
+                    <li><strong>Pituitary:</strong> the gland enlarges by up to 50%—a fact that has implications
+                    for pituitary apoplexy and for women with pre-existing pituitary tumours.</li>
+                </ul>
+            </div>
+
+            <p>
+                These adaptations are normal and necessary. The challenge lies in distinguishing them from
+                pathology—for example, the physiological TSH suppression of the first trimester from overt
+                hyperthyroidism, or the mild glucosuria of pregnancy from gestational diabetes.
+            </p>
+        </section>
+
+        <!-- ===== EPIDEMIOLOGY & RISK FACTORS ===== -->
+        <section>
+            <h2>Epidemiology &amp; Risk Factors</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Condition</th>
+                            <th>Prevalence</th>
+                            <th>Key Risk Factors</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Gestational Diabetes</strong></td>
+                            <td>6–9% (varies by population)</td>
+                            <td>Obesity, advanced maternal age, family history, previous GDM, polycystic ovary syndrome</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Overt Hypothyroidism</strong></td>
+                            <td>0.3–0.5%</td>
+                            <td>Autoimmune thyroid disease, iodine deficiency, previous thyroid surgery/ablation</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Graves' Disease</strong></td>
+                            <td>0.2–0.4%</td>
+                            <td>Autoimmune predisposition, family history, smoking</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adrenal Insufficiency</strong></td>
+                            <td>Rare (1:3000–1:5000)</td>
+                            <td>Autoimmune adrenalitis, tuberculosis, previous pituitary surgery, long-term steroid use</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Prolactinoma</strong></td>
+                            <td>~1:1000 women</td>
+                            <td>Female sex, previous macroprolactinoma, pregnancy itself (physiological enlargement)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Primary Hyperparathyroidism</strong></td>
+                            <td>~1:2000 pregnancies</td>
+                            <td>Female sex, older age, previous hypercalcaemia, MEN1</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== PATHOPHYSIOLOGY ===== -->
+        <section>
+            <h2>Pathophysiology</h2>
+            <p>
+                The pathophysiology of endocrine disorders in pregnancy is best understood through the lens of
+                <strong>physiological stress testing</strong>. Pregnancy imposes a metabolic and hormonal load that
+                unmasks subclinical disease and amplifies existing pathology.
+            </p>
+            <div class="card">
+                <h4>Gestational Diabetes Mellitus</h4>
+                <p>
+                    As pregnancy progresses, placental hormones—particularly hPL, cortisol, and progesterone—induce
+                    progressive insulin resistance. The maternal pancreas must increase insulin secretion by
+                    2–3 fold to maintain euglycaemia. When β-cell reserve is insufficient, gestational diabetes
+                    develops. This is why GDM typically appears in the second half of pregnancy, and why women with
+                    pre-existing insulin resistance (e.g., PCOS, obesity) are at highest risk.
+                </p>
+            </div>
+            <div class="card card-soft">
+                <h4>Thyroid Disorders</h4>
+                <p>
+                    The thyroid gland must increase its hormone production by approximately 50% during pregnancy,
+                    driven by rising TBG levels and the thyrotropic activity of hCG. In iodine-sufficient regions,
+                    the thyroid adapts readily. In the presence of autoimmune disease, however, this increased
+                    demand can precipitate hypothyroidism or, in Graves' disease, result in fluctuating
+                    thyrotoxicosis. Additionally, the immunosuppressive state of pregnancy often ameliorates
+                    autoimmune thyroid disease in the second and third trimesters—but this is followed by a
+                    postpartum flare.
+                </p>
+            </div>
+            <div class="card">
+                <h4>Adrenal and Pituitary</h4>
+                <p>
+                    The adrenal axis is characterised by rising cortisol levels (total and free) and a blunted
+                    response to ACTH stimulation. In women with adrenal insufficiency, the inability to mount an
+                    adequate cortisol response to the stress of labour can lead to adrenal crisis—a true obstetric
+                    emergency. Similarly, the physiological enlargement of the pituitary gland can compress the
+                    optic chiasm in women with pre-existing macroadenomas, or precipitate pituitary apoplexy.
+                </p>
+            </div>
+            <div class="card card-blue">
+                <h4>Calcium and Bone</h4>
+                <p>
+                    Fetal skeletal mineralisation requires approximately 30 g of calcium, mostly in the third
+                    trimester. Maternal adaptations include increased intestinal calcium absorption (driven by
+                    calcitriol) and increased renal calcium reabsorption. PTH typically decreases, while PTHrP
+                    (produced by the placenta and breast) rises. In primary hyperparathyroidism, the physiological
+                    fall in PTH does not occur, and hypercalcaemia can lead to maternal complications
+                    (pancreatitis, nephrolithiasis) and fetal hypoparathyroidism.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== CLINICAL PRESENTATION ===== -->
+        <section>
+            <h2>Clinical Presentation</h2>
+            <h3>History &amp; Symptoms</h3>
+            <ul>
+                <li><strong>Gestational Diabetes:</strong> Often asymptomatic; may present with polyuria, polydipsia,
+                recurrent infections (especially urinary tract), or fetal macrosomia on ultrasound.</li>
+                <li><strong>Thyroid Disease:</strong> Fatigue, heat intolerance, palpitations (hyperthyroidism) or
+                cold intolerance, weight gain, constipation (hypothyroidism). Overlap with pregnancy symptoms
+                makes clinical diagnosis challenging.</li>
+                <li><strong>Adrenal Insufficiency:</strong> Unexplained nausea, vomiting, fatigue, postural
+                hypotension, hypoglycaemia—especially in the third trimester or during labour.</li>
+                <li><strong>Pituitary:</strong> Headache, visual field defects (bitemporal hemianopia), galactorrhoea,
+                or symptoms of hypopituitarism (amenorrhoea, fatigue, hypotension).</li>
+                <li><strong>Calcium Disorders:</strong> Hypercalcaemia may cause nausea, vomiting, constipation,
+                confusion, or renal stones; hypocalcaemia (rare) causes paraesthesia, carpopedal spasm, or seizures.</li>
+            </ul>
+
+            <h3>Physical Examination</h3>
+            <ul>
+                <li><strong>General:</strong> Check for goitre, thyroid bruit, ophthalmopathy (Graves'), and signs
+                of pre-eclampsia (hypertension, proteinuria) which may coexist with endocrine disease.</li>
+                <li><strong>Skin:</strong> Hyperpigmentation may suggest Addison's disease; striae and acanthosis
+                nigricans in insulin resistance.</li>
+                <li><strong>Cardiovascular:</strong> Tachycardia, flow murmurs (common in pregnancy); postural
+                hypotension in adrenal insufficiency.</li>
+                <li><strong>Neurological:</strong> Visual fields (pituitary), deep tendon reflexes (hypothyroidism
+                has delayed relaxation; hyperthyroidism is brisk).</li>
+            </ul>
+        </section>
+
+        <!-- ===== CLINICAL REASONING ===== -->
+        <section>
+            <h2>Clinical Reasoning</h2>
+            <div class="highlight-box">
+                <p>
+                    <strong>Why does gestational diabetes typically present in the second half of pregnancy?</strong>
+                    Because the peak of placental hormone secretion—and therefore the peak of insulin resistance—occurs
+                    between 24 and 28 weeks. This is precisely why we screen at that gestational window.
+                </p>
+            </div>
+            <p>
+                When a pregnant woman presents with fatigue and weight gain, it is tempting to attribute these to
+                pregnancy itself. However, we must maintain a high index of suspicion for thyroid dysfunction,
+                particularly when there is a goitre, a personal or family history of autoimmune disease, or when
+                symptoms are disproportionate to gestational age.
+            </p>
+            <div class="highlight-box">
+                <p>
+                    <strong>Why does a woman with Graves' disease often improve in the second half of pregnancy?</strong>
+                    The immune suppression of pregnancy—mediated by rising oestrogen, progesterone, and cortisol—reduces
+                    the activity of the autoimmune process. TSH-receptor antibodies may decline, and the thyrotropic
+                    effect of hCG may also contribute to relative euthyroidism. However, this is transient; the
+                    postpartum rebound is well-described.
+                </p>
+            </div>
+            <p>
+                In adrenal insufficiency, the <em>stress response</em> is key. Labour, delivery, and the immediate
+                postpartum period are among the most metabolically demanding events a woman will experience.
+                A woman with unrecognised adrenal insufficiency may present with refractory hypotension,
+                hypoglycaemia, or hyponatraemia. This is a diagnostic trap: the differential includes sepsis,
+                haemorrhage, and pre-eclampsia. A high cortisol index of suspicion—and a low threshold for
+                empirical hydrocortisone—can be life-saving.
+            </p>
+        </section>
+
+        <!-- ===== DIFFERENTIAL DIAGNOSIS ===== -->
+        <section>
+            <h2>Differential Diagnosis</h2>
+            <div class="table-wrap striped">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Presentation</th>
+                            <th>Possible Diagnoses</th>
+                            <th>Distinguishing Features</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hyperthyroid symptoms</strong></td>
+                            <td>Graves' disease, gestational transient thyrotoxicosis (GTT), toxic nodule, subacute thyroiditis</td>
+                            <td>TRAb positive in Graves'; GTT has low TSH, normal/high T4, no TRAb, resolves by 16–20 weeks</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hypothyroid symptoms</strong></td>
+                            <td>Autoimmune hypothyroidism, postpartum thyroiditis, iodine deficiency, pituitary dysfunction</td>
+                            <td>High TSH, low free T4; check anti-TPO antibodies; postpartum thyroiditis has characteristic timing</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hyperglycaemia</strong></td>
+                            <td>GDM, pre-existing diabetes (type 1 or 2), steroid-induced, Cushing's syndrome</td>
+                            <td>GDM diagnosed by OGTT; type 1 has ketosis, autoantibodies; Cushing's has typical features</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hypotension + fatigue</strong></td>
+                            <td>Adrenal insufficiency, hypopituitarism, sepsis, haemorrhage, cardiac dysfunction</td>
+                            <td>Low cortisol ± high ACTH; sodium low, potassium high (primary); secondary has low ACTH</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Headache + visual field defect</strong></td>
+                            <td>Pituitary macroadenoma, pituitary apoplexy, Sheehan's syndrome, migraine, intracranial pathology</td>
+                            <td>MRI pituitary; apoplexy is acute, with sudden severe headache and visual loss</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hypercalcaemia</strong></td>
+                            <td>Primary hyperparathyroidism, familial hypocalciuric hypercalcaemia, malignancy (rare in pregnancy)</td>
+                            <td>High PTH in primary; low urinary calcium in FHH; malignancy has low PTH</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== DIAGNOSTIC APPROACH ===== -->
+        <section>
+            <h2>Diagnostic Approach</h2>
+
+            <h3>History &amp; Physical Examination</h3>
+            <p>
+                A thorough history should include obstetric history, previous endocrine disorders, medications
+                (including iodine-containing products), and symptoms of endocrine dysfunction. Physical examination
+                should focus on thyroid examination, skin changes, visual fields, and signs of volume status and
+                hyperglycaemia.
+            </p>
+
+            <h3>Laboratory Investigations</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Condition</th>
+                            <th>Key Tests</th>
+                            <th>Interpretation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>GDM</strong></td>
+                            <td>75 g OGTT at 24–28 weeks; fasting plasma glucose</td>
+                            <td>IADPSG/WHO criteria: fasting ≥5.1, 1h ≥10.0, 2h ≥8.5 mmol/L</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Thyroid</strong></td>
+                            <td>TSH, free T4, anti-TPO antibodies; TRAb if Graves' suspected</td>
+                            <td>TSH suppressed → hyperthyroidism; TSH elevated → hypothyroidism. Reference ranges are trimester-specific</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adrenal</strong></td>
+                            <td>08:00 cortisol, ACTH, short Synacthen test; electrolytes</td>
+                            <td>Low cortisol ± high ACTH → primary adrenal; low ACTH → secondary</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pituitary</strong></td>
+                            <td>Prolactin, TSH, free T4, cortisol, IGF-1, visual fields, MRI (with gadolinium if indicated)</td>
+                            <td>Prolactin >200 µg/L suggests macroadenoma; visual fields assess chiasmal compression</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Calcium</strong></td>
+                            <td>Total and adjusted calcium, PTH, 25-hydroxyvitamin D, urine calcium/creatinine</td>
+                            <td>High Ca + high PTH → primary hyperparathyroidism; low Ca + high PTH → vitamin D deficiency or renal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Dynamic Tests &amp; Imaging</h3>
+            <ul>
+                <li><strong>OGTT:</strong> The cornerstone of GDM diagnosis; should be performed as per national guidelines.</li>
+                <li><strong>Short Synacthen Test:</strong> 250 µg ACTH, cortisol measured at 0 and 30–60 minutes;
+                <span class="text-muted">a rise of &lt;550 nmol/L suggests adrenal insufficiency.</span></li>
+                <li><strong>Thyroid Ultrasound:</strong> Useful to assess nodularity, vascularity, and to guide biopsy if nodules are present.</li>
+                <li><strong>MRI Pituitary:</strong> The imaging modality of choice for pituitary lesions in pregnancy
+                (avoid gadolinium unless absolutely necessary).</li>
+            </ul>
+            <div class="highlight-box">
+                <strong>Clinical Pearl:</strong> In pregnancy, TSH reference ranges are lower in the first trimester
+                (0.1–2.5 mIU/L) and gradually rise in the second and third trimesters. Using non-pregnant ranges
+                leads to overdiagnosis of hyperthyroidism.
+            </div>
+        </section>
+
+        <!-- ===== SEVERITY & RISK STRATIFICATION ===== -->
+        <section>
+            <h2>Severity Assessment &amp; Risk Stratification</h2>
+            <div class="card">
+                <h4>Gestational Diabetes</h4>
+                <ul>
+                    <li><strong>Low risk:</strong> Fasting glucose &lt;5.1 mmol/L, normal OGTT, no macrosomia, good glycaemic control with diet.</li>
+                    <li><strong>Moderate risk:</strong> Fasting glucose 5.1–6.0 mmol/L, require metformin or insulin, fetal growth >90th percentile.</li>
+                    <li><strong>High risk:</strong> Fasting glucose >6.0 mmol/L, poor glycaemic control, previous GDM with complications,
+                    macrosomia, pre-eclampsia, or need for high-dose insulin.</li>
+                </ul>
+            </div>
+            <div class="card card-soft">
+                <h4>Thyroid Disease</h4>
+                <ul>
+                    <li><strong>Hyperthyroidism:</strong> Risk stratified by TSH level, free T4 elevation, TRAb titre,
+                    presence of ophthalmopathy, and adequacy of control on antithyroid drugs.</li>
+                    <li><strong>Hypothyroidism:</strong> Risk based on TSH level, anti-TPO status, and the presence of
+                    goitre or nodules. Women with TSH >4.0 mIU/L or who require >50 µg levothyroxine have higher risk.</li>
+                </ul>
+            </div>
+            <div class="card card-blue">
+                <h4>Adrenal &amp; Pituitary</h4>
+                <ul>
+                    <li><strong>Adrenal insufficiency:</strong> Risk is high in women with confirmed AI, especially
+                    during labour, delivery, and postoperatively. Women on chronic steroids need stress-dose coverage.</li>
+                    <li><strong>Pituitary adenoma:</strong> Macroprolactinomas (>10 mm) carry the highest risk of
+                    visual compromise and apoplexy during pregnancy.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== MANAGEMENT ===== -->
+        <section>
+            <h2>Management Approach</h2>
+
+            <h3>Lifestyle &amp; Non-Pharmacological</h3>
+            <ul>
+                <li><strong>Diet:</strong> For GDM, medical nutrition therapy with carbohydrate counting, low glycaemic
+                index foods, and three small meals plus snacks.</li>
+                <li><strong>Exercise:</strong> Moderate physical activity (30 minutes daily) improves insulin sensitivity
+                and reduces the need for pharmacological therapy.</li>
+                <li><strong>Weight Management:</strong> Institute of Medicine guidelines; appropriate weight gain
+                reduces GDM risk and improves outcomes.</li>
+            </ul>
+
+            <h3>Pharmacological Therapy</h3>
+            <div class="table-wrap striped">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Condition</th>
+                            <th>First-Line Therapy</th>
+                            <th>Second-Line / Monitoring</th>
+                            <th>Special Considerations</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>GDM</strong></td>
+                            <td>Metformin (if diet fails), insulin</td>
+                            <td>Insulin (glargine/aspart), glycaemic targets: fasting <5.3, 1h <7.8, 2h <6.7 mmol/L</td>
+                            <td>Monitor fetal growth; adjust insulin based on OGTT; postpartum OGTT at 6–12 weeks</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hyperthyroidism (Graves')</strong></td>
+                            <td>Propylthiouracil (PTU) in first trimester; carbimazole/methimazole after</td>
+                            <td>Beta-blockers (propranolol) for symptom control; monitor TSH, free T4 monthly</td>
+                            <td>PTU preferred in first trimester due to lower risk of embryopathy</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hypothyroidism</strong></td>
+                            <td>Levothyroxine; dose adjustment (increase by 30–50% after conception)</td>
+                            <td>Monitor TSH every 4–6 weeks; target TSH <2.5 mIU/L in first trimester</td>
+                            <td>Check iron/calcium supplements separately from levothyroxine</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adrenal Insufficiency</strong></td>
+                            <td>Hydrocortisone (10–20 mg AM, 5–10 mg PM) ± fludrocortisone</td>
+                            <td>Stress-dose corticosteroids (e.g., hydrocortisone 50–100 mg IV) during labour</td>
+                            <td>Consider mineralocorticoid supplementation in primary AI</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Prolactinoma</strong></td>
+                            <td>Bromocriptine or cabergoline (discontinue once pregnancy confirmed if microadenoma)</td>
+                            <td>Visual field testing and MRI if symptoms develop; macroprolactinomas may need continued therapy</td>
+                            <td>Monitor for tumour expansion; cabergoline has better tolerability</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Primary Hyperparathyroidism</strong></td>
+                            <td>Conservative management; hydration, low-calcium diet; consider surgery if severe</td>
+                            <td>Monitor calcium and fetal growth; surgery in second trimester if refractory</td>
+                            <td>Parathyroidectomy in second trimester is the preferred surgical timing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Monitoring &amp; Follow-Up</h3>
+            <ul>
+                <li><strong>GDM:</strong> Daily finger-prick glucose monitoring; HbA1c every 6–8 weeks; fetal growth
+                ultrasound every 4–6 weeks; postpartum OGTT.</li>
+                <li><strong>Thyroid:</strong> TSH every 4–6 weeks; free T4 as needed; TRAb in Graves' disease in the
+                third trimester (predicts neonatal thyrotoxicosis).</li>
+                <li><strong>Adrenal:</strong> Clinical monitoring for symptoms; baseline cortisol; stress-dose
+                hydrocortisone during labour; postpartum weaning.</li>
+                <li><strong>Pituitary:</strong> Visual fields every 4–6 weeks in macroprolactinomas; MRI only if symptoms
+                or field defects develop.</li>
+            </ul>
+
+            <h3>Special Populations</h3>
+            <ul>
+                <li><strong>Obesity:</strong> Higher insulin requirements; increased risk of GDM, pre-eclampsia, and
+                thromboembolism. Multidisciplinary care is essential.</li>
+                <li><strong>Multiple pregnancy:</strong> Greater hormonal burden; higher risk of GDM, hyperthyroidism,
+                and pre-eclampsia.</li>
+                <li><strong>Pre-existing diabetes:</strong> Tight glycaemic control before conception is paramount
+                (HbA1c target <6.5%, ideally <6.0% if achievable without hypoglycaemia).</li>
+            </ul>
+        </section>
+
+        <!-- ===== ENDOCRINE EMERGENCIES ===== -->
+        <section>
+            <h2>Endocrine Emergencies in Pregnancy</h2>
+
+            <div class="emergency-box">
+                <h4>⚡ Thyroid Storm</h4>
+                <p><strong>Presentation:</strong> Fever, tachycardia, agitation, vomiting, diarrhoea, jaundice, and
+                altered mental status in a pregnant woman with thyrotoxicosis.</p>
+                <p><strong>Management:</strong>
+                <br />• PTU 600–1000 mg loading, then 200 mg every 6 hours
+                <br />• Propranolol 60–80 mg every 6 hours (or esmolol IV)
+                <br />• Dexamethasone 2 mg IV every 6 hours (inhibits T4→T3 conversion)
+                <br />• Supportive care: fluids, cooling, treat precipitating factors
+                <br />• Urgent delivery may be required if unresponsive to medical therapy.
+                </p>
+            </div>
+
+            <div class="emergency-box">
+                <h4>⚡ Myxedema Coma</h4>
+                <p><strong>Presentation:</strong> Hypothermia, bradycardia, hypotension, hypoglycaemia, and coma in a
+                pregnant woman with severe hypothyroidism.</p>
+                <p><strong>Management:</strong>
+                <br />• IV levothyroxine 200–500 µg loading, then 50–100 µg daily
+                <br />• IV hydrocortisone 100 mg (in case of coexisting adrenal insufficiency)
+                <br />• Supportive care: rewarming, glucose, fluids, vasopressors if needed.
+                </p>
+            </div>
+
+            <div class="emergency-box">
+                <h4>⚡ Adrenal Crisis</h4>
+                <p><strong>Presentation:</strong> Hypotension, hyponatraemia, hyperkalaemia, hypoglycaemia, vomiting,
+                and shock—often precipitated by labour, infection, or surgery.</p>
+                <p><strong>Management:</strong>
+                <br />• Hydrocortisone 100 mg IV bolus, then 50 mg every 6 hours
+                <br />• 0.9% normal saline rapid infusion
+                <br />• Treat underlying precipitant; monitor glucose and electrolytes.
+                </p>
+            </div>
+
+            <div class="emergency-box">
+                <h4>⚡ Pituitary Apoplexy</h4>
+                <p><strong>Presentation:</strong> Sudden severe headache, visual loss, ophthalmoplegia, and
+                hypopituitarism in a pregnant woman (especially with a macroadenoma).</p>
+                <p><strong>Management:</strong>
+                <br />• MRI without gadolinium; urgent neurosurgery if visual compromise
+                <br />• Corticosteroids (hydrocortisone 100 mg IV)
+                <br />• Monitor and correct other pituitary hormone deficiencies.
+                </p>
+            </div>
+
+            <div class="emergency-box">
+                <h4>⚡ Severe Hypoglycaemia</h4>
+                <p><strong>Presentation:</strong> Sweating, confusion, seizures, or coma—most common in women with
+                pre-existing type 1 diabetes or insulin-treated GDM.</p>
+                <p><strong>Management:</strong>
+                <br />• 10% dextrose IV bolus (25 g) or glucagon 1 mg IM if no IV access
+                <br />• Continuous glucose monitoring and careful insulin adjustment post-event.
+                </p>
+            </div>
+
+            <div class="emergency-box">
+                <h4>⚡ Hypercalcaemic Crisis</h4>
+                <p><strong>Presentation:</strong> Nausea, vomiting, dehydration, confusion, lethargy, cardiac
+                arrhythmias—rare but life-threatening.</p>
+                <p><strong>Management:</strong>
+                <br />• 0.9% saline IV at 200–300 mL/hour
+                <br />• Loop diuretic (furosemide) after volume repletion
+                <br />• Calcitonin 4 IU/kg SC (rapid effect)
+                <br />• Bisphosphonate (e.g., zoledronate) if refractory.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== COMPLICATIONS ===== -->
+        <section>
+            <h2>Complications</h2>
+            <div class="card">
+                <h4>Maternal Complications</h4>
+                <ul>
+                    <li><strong>GDM:</strong> Pre-eclampsia, caesarean section, shoulder dystocia, postpartum
+                    haemorrhage, future type 2 diabetes (50% risk within 10 years).</li>
+                    <li><strong>Thyroid:</strong> Preterm delivery, pre-eclampsia, placental abruption, postpartum
+                    thyroiditis.</li>
+                    <li><strong>Adrenal:</strong> Adrenal crisis, preterm labour, postpartum depression.</li>
+                    <li><strong>Pituitary:</strong> Tumour expansion, apoplexy, Sheehan's syndrome, visual loss.</li>
+                    <li><strong>Calcium:</strong> Nephrolithiasis, pancreatitis, pre-eclampsia, postpartum
+                    hypocalcaemia.</li>
+                </ul>
+            </div>
+            <div class="card card-soft">
+                <h4>Fetal/Neonatal Complications</h4>
+                <ul>
+                    <li><strong>GDM:</strong> Macrosomia, neonatal hypoglycaemia, respiratory distress syndrome,
+                    hyperbilirubinaemia, future obesity and diabetes.</li>
+                    <li><strong>Thyroid:</strong> Neonatal hyperthyroidism (if TRAb positive), hypothyroidism,
+                    goitre, preterm birth.</li>
+                    <li><strong>Adrenal:</strong> Intrauterine growth restriction, adrenal insufficiency in the
+                    newborn (if maternal steroid use).</li>
+                    <li><strong>Calcium:</strong> Neonatal hypocalcaemia (with maternal hyperparathyroidism),
+                    intrauterine growth restriction.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== PROGNOSIS ===== -->
+        <section>
+            <h2>Prognosis</h2>
+            <p>
+                The prognosis for endocrine disorders in pregnancy is generally excellent with early detection
+                and appropriate management. However, untreated or poorly controlled disease carries significant
+                morbidity.
+            </p>
+            <ul>
+                <li><strong>GDM:</strong> Most women return to normal glucose homeostasis postpartum, but they
+                have a 50% lifetime risk of type 2 diabetes. Lifestyle intervention and annual screening are
+                recommended.</li>
+                <li><strong>Thyroid disease:</strong> Autoimmune thyroid disease often improves in pregnancy but
+                flares postpartum. Women with Graves' disease require monitoring for neonatal thyrotoxicosis.</li>
+                <li><strong>Adrenal insufficiency:</strong> With appropriate corticosteroid coverage, women with
+                adrenal insufficiency can have safe pregnancies and deliveries.</li>
+                <li><strong>Pituitary adenoma:</strong> Microprolactinomas have a low risk of expansion; macroprolactinomas
+                require close monitoring but outcomes are good with appropriate care.</li>
+                <li><strong>Primary hyperparathyroidism:</strong> Conservative management is often sufficient;
+                surgical intervention in the second trimester has good outcomes.</li>
+            </ul>
+        </section>
+
+        <!-- ===== COMMON PITFALLS ===== -->
+        <section>
+            <h2>Common Pitfalls</h2>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 1: Using non-pregnant reference ranges for TSH.</strong><br />
+                First-trimester TSH is normally suppressed (0.1–2.5 mIU/L). Using the non-pregnant range leads to
+                overdiagnosis of hyperthyroidism and unnecessary treatment.</p>
+            </div>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 2: Failing to adjust levothyroxine dose upon confirmation of pregnancy.</strong><br />
+                Women on levothyroxine require a 30–50% increase in dose after conception. Waiting until symptoms
+                or abnormal TSH appears means the fetus has been exposed to hypothyroidism during a critical
+                developmental window.</p>
+            </div>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 3: Misdiagnosing gestational transient thyrotoxicosis as Graves' disease.</strong><br />
+                GTT typically presents in the first trimester, with low TSH and elevated free T4, but no TRAb.
+                It resolves spontaneously by 16–20 weeks. Antithyroid drugs are not required.</p>
+            </div>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 4: Forgetting to screen for adrenal insufficiency in women on long-term steroids.</strong><br />
+                Any woman on prednisolone (&gt;7.5 mg/day for more than 4 weeks) in the past year is at risk of
+                adrenal suppression. Stress-dose steroids during labour are mandatory.</p>
+            </div>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 5: Overlooking pituitary apoplexy.</strong><br />
+                A pregnant woman with a sudden severe headache, visual field defect, or ophthalmoplegia must be
+                evaluated for pituitary apoplexy—especially if she has a known pituitary tumour.</p>
+            </div>
+
+            <div class="pitfall-box">
+                <p><strong>Pitfall 6: Failing to perform a postpartum OGTT in women with GDM.</strong><br />
+                Women with GDM have a 50% risk of developing type 2 diabetes within 10 years. A 6–12 week
+                postpartum OGTT is essential to identify those with persistent dysglycaemia.</p>
+            </div>
+        </section>
+
+        <!-- ===== CLINICAL PEARLS ===== -->
+        <section>
+            <h2>Clinical Pearls</h2>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 1:</strong> In a pregnant woman with nausea and vomiting, always consider
+                hyperthyroidism—and in severe cases, the differential includes hyperemesis gravidarum with
+                transient thyrotoxicosis.
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 2:</strong> When a woman with Graves' disease becomes euthyroid in the third
+                trimester, do not assume she is cured—the postpartum flare is almost inevitable.
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 3:</strong> A macroprolactinoma that enlarges during pregnancy typically does so
+                in the first half. Visual field testing every 4–6 weeks is the most sensitive bedside monitor.
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 4:</strong> In primary hyperparathyroidism, the maternal calcium may fall in the
+                third trimester due to increased fetal calcium uptake. The neonatal risk is highest if the mother
+                is hypercalcaemic at delivery.
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 5:</strong> Postpartum thyroiditis is underdiagnosed. Women who present with
+                fatigue, depression, or palpitations 4–12 weeks postpartum should have a TSH checked.
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>💡 Pearl 6:</strong> For women with type 1 diabetes, pregnancy is a period of increased
+                insulin sensitivity in the first trimester, followed by profound insulin resistance later on.
+                Frequent adjustment of insulin doses is essential.
+            </div>
+        </section>
+
+        <!-- ===== STEPWISE CLINICAL ALGORITHM ===== -->
+        <section>
+            <h2>Stepwise Clinical Algorithm</h2>
+            <p class="section-subtitle">A practical approach to the pregnant woman with suspected endocrine disorder</p>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 1</span>
+                <div class="step-content">
+                    <strong>Clinical suspicion</strong> – based on symptoms, risk factors, and routine screening
+                    (e.g., OGTT, first-trimester TSH).
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 2</span>
+                <div class="step-content">
+                    <strong>Targeted history &amp; examination</strong> – obstetric history, medications, family
+                    history, goitre, visual fields, volume status, skin changes.
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 3</span>
+                <div class="step-content">
+                    <strong>Focused investigations</strong> – TSH, free T4, OGTT, cortisol/ACTH, prolactin,
+                    calcium/PTH, as indicated by the clinical picture.
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 4</span>
+                <div class="step-content">
+                    <strong>Interpretation with gestational norms</strong> – use trimester-specific reference
+                    ranges; avoid overdiagnosis of physiological changes.
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 5</span>
+                <div class="step-content">
+                    <strong>Initiate treatment</strong> – lifestyle, oral agents, insulin, levothyroxine, or
+                    antithyroid drugs as per guidelines; involve multidisciplinary team (endocrinology, obstetrics,
+                    dietetics).
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 6</span>
+                <div class="step-content">
+                    <strong>Monitoring</strong> – regular review of glycaemic control, TSH, fetal growth, and
+                    maternal well-being; adjust therapy accordingly.
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 7</span>
+                <div class="step-content">
+                    <strong>Delivery planning</strong> – stress-dose steroids for adrenal insufficiency, thyroid
+                    function optimisation, glycaemic control in labour, and neonatal monitoring.
+                </div>
+            </div>
+            <div class="flow-arrow">↓</div>
+
+            <div class="algorithm-step">
+                <span class="step-label">Step 8</span>
+                <div class="step-content">
+                    <strong>Postpartum care</strong> – OGTT for GDM, thyroid function monitoring, adjustment of
+                    medications, and long-term risk counselling.
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TAKE-HOME MESSAGES ===== -->
+        <section>
+            <div class="take-home">
+                <h3>Take-Home Messages</h3>
+                <ul>
+                    <li>Pregnancy is a physiological stress test for the e
+...
+
+[Message clipped]  View entire message
